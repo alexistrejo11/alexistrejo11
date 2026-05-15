@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Alexis Trejo
 
-## 🚀 Mid-Level Backend Developer | Distributed Systems Specialist
+## 🚀 Backend Developer | Distributed Systems Specialist
 
 **Backend-Focused Engineer** with expertise in building scalable, high-performance distributed systems and microservices architecture.
 
