@@ -1,72 +1,80 @@
 # 👋 Hello, I'm Alexis Trejo
 
-## 🚀 Backend Developer | Distributed Systems Specialist
+## Software Developer | AI Engineering | Infrastructure & Systems
 
-**Backend-Focused Engineer** with expertise in building scalable, high-performance distributed systems and microservices architecture.
+I'm interested in the engineering of software systems from design and architecture to implementation, automation, deployment, and operations.
 
-## 💻 Technical Stack
+My approach focuses on system design, AI-driven engineering workflows, and the infrastructure required to build and operate reliable software.
 
-### **Backend Core**
-- **Java** - Spring Boot (Microservices Specialist)
-- **Go** - Proficient in concurrent systems
-- **Python** - Django, FastAPI
+## 🧭 Areas of Interest
 
-### **Frontend**
-- **Angular** with TypeScript
-- HTML5, CSS3
+### 01. Software Engineering & Architecture
 
-### **Databases & Storage**
-- **PostgreSQL** - Relational databases
-- **MongoDB** - NoSQL solutions
-- **Redis** - Caching & sessions
-- **Elasticsearch** - Search & analytics
-
-### **DevOps & Infrastructure**
-- **Docker** - Containerization
-- **Git** - Version control
-- **RabbitMQ** - Message brokering
-
-## 🏗️ Architecture & Design Expertise
-
-### **Software Architecture**
-- Microservices patterns
+- Software architecture and system design
+- Distributed systems and microservices
 - Event-driven architecture
-- REST API design
-- System scalability planning
-
-### **Design Patterns**
-- Gang of Four (GoF) patterns
+- API design and system integration
 - Domain-Driven Design (DDD)
-- Repository & Factory patterns
-- Strategy and Observer patterns
+- Design patterns and architectural principles
+- SQL and NoSQL databases
+- Software quality, testing, and maintainability
 
-### **Distributed Systems Patterns**
-- Circuit Breaker
-- Saga Pattern
-- CQRS (Command Query Responsibility Segregation)
-- Event Sourcing
-- Service Discovery
+### 02. AI Engineering & Agentic Systems
 
-## 📈 Professional Focus
+- AI-driven software development
+- AI agent orchestration and multi-agent workflows
+- Context engineering
+- Specification-driven development
+- Agent-assisted implementation and code review
+- Automated testing and validation
+- AI-powered engineering workflows
 
-**Specializing in:**
-- Scalable backend systems
-- High-throughput microservices
-- Distributed system design
-- Performance optimization
-- Clean architecture implementation
+### 03. Infrastructure & Operations
 
-## 📫 Get In Touch
+- Linux systems and administration
+- DevOps practices and automation
+- Networking and network fundamentals
+- Containerization and orchestration
+- CI/CD pipelines
+- Cloud infrastructure
+- System monitoring and observability
+- Message brokers and distributed communication
 
-- 📧 **Email**: [marcoalexispt.02@gmail.com](mailto:marcoalexispt.02@gmail.com)
-- 📱 **Phone**: +52 55 25064562
-- 💼 **LinkedIn**: [Your LinkedIn Profile]()
-- 🌐 **Portfolio**: [Your Portfolio Website]()
+## 🛠️ Technologies & Tools
 
-## 🎯 Current Focus
+**Programming & Development**
+- Java, Kotlin, Go, Python, TypeScript
+- Spring Boot, Django, FastAPI, Angular
 
-Building robust, scalable backend systems with Java/Spring Boot microservices while expanding expertise in Go for high-performance distributed applications.
+**Databases & Storage**
+- SQL and NoSQL
+- Relational and document databases
+- Caching and search engines
+
+**Infrastructure & DevOps**
+- Linux, Docker, Git
+- CI/CD and automation
+- Cloud and networking
+- RabbitMQ
+- Kafka
+
+**AI & Development Workflows**
+- AI coding agents
+- Agent orchestration
+- Specification and context engineering
+- Automated code analysis and testing
+
+## 🏗️ Engineering Philosophy
+
+I believe software engineering goes beyond writing code. It involves understanding problems, designing systems, making architectural decisions, orchestrating tools and validating outcomes.
+
+My focus is on building maintainable, reliable systems through sound engineering principles and increasingly capable AI-driven workflows.
+
+## 📫 Get in Touch
+
+- 📧 **Email:** [marcoalexispt.02@gmail.com](mailto:marcoalexispt.02@gmail.com)
+- 🌐 **Portfolio:** [alexis-trejo.com](alexis-trejo.com)
 
 ---
 
-*Open to new opportunities and technical collaborations in backend development and distributed systems architecture.*
+*Exploring the intersection of software engineering, artificial intelligence, and infrastructure.*
